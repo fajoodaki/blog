@@ -13,7 +13,7 @@ Route::prefix('auth')->group(function () {
 Route::middleware('optional.auth')->group(function () {
     Route::prefix('posts')->group(function () {
         Route::get('/', [PostController::class, 'index']);
-        Route::post('{post}', [PostController::class, 'show']);
+        Route::get('{post}', [PostController::class, 'show']);
     });
 });
 
